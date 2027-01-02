@@ -16,3 +16,11 @@ Tiny helpers for working with JSON data
 - Document experiments
 
 *Logged on 2026-12-27 (round 2).*
+
+## This week's focus
+
+- Write small well-structured scripts
+- Improve README documentation
+- Read a new open-source project
+
+*Logged on 2027-01-02 (round 7).*
